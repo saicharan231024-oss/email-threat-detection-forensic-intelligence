@@ -1,0 +1,16 @@
+Received: from mail.sketchy-domain.ru (mail.sketchy-domain.ru [185.220.101.45])
+	by mx.example.com with ESMTPS id abc123
+	for <victim@example.com>; Wed, 26 Aug 2026 10:15:00 +0000
+Received: from internal-relay.sketchy-domain.ru (internal-relay [10.0.0.5])
+	by mail.sketchy-domain.ru; Wed, 26 Aug 2026 10:14:58 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=sketchy-domain.ru;
+	s=default; h=from:to:subject; bh=abc123==; b=xyz789==
+From: "Bank Security Team" <security@sketchy-domain.ru>
+To: victim@example.com
+Subject: URGENT: Verify your account now
+Message-ID: <fakeid123@sketchy-domain.ru>
+Reply-To: phisher@another-domain.ru
+Content-Type: text/plain
+
+Dear Customer, your account has been suspended. Click here immediately
+to verify your identity or it will be permanently closed within 24 hours.

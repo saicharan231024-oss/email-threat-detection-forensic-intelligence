@@ -1,0 +1,10 @@
+pandas
+scikit-learn
+joblib
+requests
+dnspython
+python-whois
+streamlit
+streamlit-folium
+folium
+networkx
